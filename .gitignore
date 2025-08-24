@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+mlruns/
+.ipynb_checkpoints/
+mlartifacts/
+absa_llm_judge_results/
